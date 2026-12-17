@@ -1,0 +1,7 @@
+# Always keep Unix LF line endings for Linux kernel sources, Makefiles, and shell scripts
+* text=auto
+*.c text eol=lf
+*.h text eol=lf
+*.sh text eol=lf
+Makefile text eol=lf
+*.md text eol=lf
